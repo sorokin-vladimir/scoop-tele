@@ -1,19 +1,19 @@
 {
-    "version": "2.1.5",
+    "version": "2.1.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.5/tele_windows_amd64.zip",
+            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_amd64.zip",
             "bin": [
                 "tele.exe"
             ],
-            "hash": "dd8326c0b063ece74523e0fab46ff77971c47bf1c5de5146d0456f4c8bc2e27c"
+            "hash": "0b71fa70417c41eb50b6e62f289aa3bccbdf31dc1552f8bb0ef06a916027100c"
         },
         "arm64": {
-            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.5/tele_windows_arm64.zip",
+            "url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_arm64.zip",
             "bin": [
                 "tele.exe"
             ],
-            "hash": "84b010c89a31d4237c0e217e56b3939479b7a660e6830b0a9293c585e4ca0f88"
+            "hash": "df30cf1e742afcef2e90c0d05eb638de2e7e76db3320ebed746a58d204b59728"
         }
     },
     "homepage": "https://github.com/sorokin-vladimir/tele",
